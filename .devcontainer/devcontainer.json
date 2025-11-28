@@ -1,0 +1,13 @@
+{
+    "name": "Python 3 with Redis",
+    "build": {
+        "dockerfile": "Dockerfile",
+        "context": ".."
+    },
+     "workspaceFolder": "/app",
+     "customizations": {
+         "jetbrains": {
+             "backend": "PyCharm",
+         }
+    }
+}

@@ -1,0 +1,4 @@
+from .mailing_data_processing import register_mailing_data_processing
+from .mailing_form_interaction import register_mailing_form_interaction
+from .manager_mailing_form import register_manager_mailing_form
+from .teacher_mailing_form import register_teacher_mailing_form

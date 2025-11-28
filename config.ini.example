@@ -1,0 +1,11 @@
+[Telegram]
+token=8141660571:AAENNJfOcmQb5LlMl1zBklH8xihs6agIWk0
+
+[Logging]
+level=INFO
+format=<b><g>{time:%%Y-%%m-%%d %%r}</g> | <level>{level:^7}</level> | <lw>{file.path}:{line}</lw> | <level>{message}</level></b>
+file=log/bot.log
+stdout=true
+rotate=true
+rotation=4 week
+compression=tar.xz

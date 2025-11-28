@@ -1,0 +1,8 @@
+version: '3.8'
+services:
+    tg_bot:
+        build: .
+        container_name: tg_bot
+        restart: always
+        volumes:
+        - '.:/app/tgbot:rw'
